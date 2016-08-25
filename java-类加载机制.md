@@ -10,20 +10,30 @@ Class Object Array不是通过类加载器
 类加载器可能被 Sceurity Manager来指向一个安全域
 
 >  JVM三种预定义类型类加载器
+
 我们首先看一下JVM预定义的三种类型类加载器，当一个 JVM 启动的时候，Java 缺省开始使用如下三种类型类装入器：
+
 启动（Bootstrap）类加载器：引导类装入器是用本地代码实现的类装入器，它负责将 <Java_Runtime_Home>/lib 下面的类库加载到内存中。由于引导类加载器涉及到虚拟机本地实现细节，开发者无法直接获取到启动类加载器的引用，所以不允许直接通过引用进行操作。
+
 标准扩展（Extension）类加载器：扩展类加载器是由 Sun 的 ExtClassLoader（sun.misc.Launcher$ExtClassLoader） 实现的。它负责将 < Java_Runtime_Home >/lib/ext 或者由系统变量 java.ext.dir 指定位置中的类库加载到内存中。开发者可以直接使用标准扩展类加载器。
 
 系统（System）类加载器：系统类加载器是由 Sun 的 AppClassLoader（sun.misc.Launcher$AppClassLoader）实现的。它负责将系统类路径（CLASSPATH）中指定的类库加载到内存中。开发者可以直接使用系统类加载器。
 
 ***Repository***
 类存储处的抽象定义，实例可能被用来从不同的源加载类
+
 >方法
+
 >storeClass
+
 > removeClass 
+
 > findClass
+
 > loadClass  
+
 >  clear()
+
 ***SyntheticRepository***
 
 
