@@ -22,9 +22,11 @@ loadClass()
 找到合适的类加载器进行类加载操作(委托父层类加载器，如果没有则使用bootstrap类加载器) ,如果没有加载则调用findClass方法
 
 findClass()
+
 向一个字节数组中读入类文件,并创建一个保护域，然后调用defineClass方法
 
 defineClass()
+
 字节码校验，通过字节码构建class对象
 
 
